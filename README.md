@@ -1,0 +1,2 @@
+# Seednrg
+My pers genesia
